@@ -1,5 +1,5 @@
 # alphameeple-zero
-Tilesets and possibly other stuff for AlphaMeeple Zero
+Tilesets and possibly other stuff for <a href="https://alphameeplezero.com/">AlphaMeeple Zero</a>
 
 ## Tilesets
 - <a href="https://github.com/yzemaze/alphameeple-zero/raw/main/tilesets/amz-1st-edition.zip">1st edition</a>
